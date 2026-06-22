@@ -1,0 +1,94 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B12"/><stop offset="1" stop-color="#101927"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="15" stdDeviation="12" flood-color="#000" flood-opacity=".34"/>
+    </filter>
+    <filter id="nodeGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#91A4C0" fill-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg2)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#dots)"/>
+  <path d="M140 185H1060" stroke="#31425A" stroke-width="2" stroke-dasharray="7 9"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" filter="url(#cardShadow)">
+    <g transform="translate(36 54)">
+      <rect width="258" height="252" rx="20" fill="#101A28" stroke="#2C4960"/>
+      <path d="M0 20A20 20 0 0 1 20 0H238A20 20 0 0 1 258 20V58H0V20Z" fill="#132638"/>
+      <circle cx="31" cy="29" r="8" fill="#72F5FF" filter="url(#nodeGlow)"/>
+      <text x="51" y="35" fill="#72F5FF" font-size="13" font-weight="800" letter-spacing="1.8">01  INTERFACE</text>
+      <text x="22" y="91" fill="#F2F7FF" font-size="18" font-weight="700">Make complexity feel clear.</text>
+      <text x="22" y="120" fill="#92A3BA" font-size="12">Fast, accessible product experiences</text>
+      <text x="22" y="139" fill="#92A3BA" font-size="12">built around real user workflows.</text>
+      <g font-family="Consolas, monospace" font-size="10" font-weight="700">
+        <rect x="22" y="174" width="74" height="28" rx="7" fill="#172C3F"/><text x="37" y="192" fill="#72F5FF">REACT</text>
+        <rect x="103" y="174" width="77" height="28" rx="7" fill="#172C3F"/><text x="117" y="192" fill="#72F5FF">NEXT.JS</text>
+        <rect x="187" y="174" width="49" height="28" rx="7" fill="#172C3F"/><text x="198" y="192" fill="#72F5FF">TS</text>
+        <rect x="22" y="210" width="83" height="28" rx="7" fill="#172C3F"/><text x="37" y="228" fill="#72F5FF">ANGULAR</text>
+        <rect x="112" y="210" width="124" height="28" rx="7" fill="#172C3F"/><text x="126" y="228" fill="#72F5FF">TAILWIND CSS</text>
+      </g>
+    </g>
+
+    <g transform="translate(326 54)">
+      <rect width="258" height="252" rx="20" fill="#101A28" stroke="#455832"/>
+      <path d="M0 20A20 20 0 0 1 20 0H238A20 20 0 0 1 258 20V58H0V20Z" fill="#1D2A20"/>
+      <circle cx="31" cy="29" r="8" fill="#D9FF70" filter="url(#nodeGlow)"/>
+      <text x="51" y="35" fill="#D9FF70" font-size="13" font-weight="800" letter-spacing="1.8">02  SERVICES</text>
+      <text x="22" y="91" fill="#F2F7FF" font-size="18" font-weight="700">Engineer for the long run.</text>
+      <text x="22" y="120" fill="#92A3BA" font-size="12">Resilient APIs and services designed</text>
+      <text x="22" y="139" fill="#92A3BA" font-size="12">for scale, observability, and change.</text>
+      <g font-family="Consolas, monospace" font-size="10" font-weight="700">
+        <rect x="22" y="174" width="80" height="28" rx="7" fill="#263523"/><text x="35" y="192" fill="#D9FF70">JAVA 17</text>
+        <rect x="109" y="174" width="127" height="28" rx="7" fill="#263523"/><text x="123" y="192" fill="#D9FF70">SPRING BOOT</text>
+        <rect x="22" y="210" width="74" height="28" rx="7" fill="#263523"/><text x="36" y="228" fill="#D9FF70">PYTHON</text>
+        <rect x="103" y="210" width="74" height="28" rx="7" fill="#263523"/><text x="116" y="228" fill="#D9FF70">FASTAPI</text>
+        <rect x="184" y="210" width="52" height="28" rx="7" fill="#263523"/><text x="195" y="228" fill="#D9FF70">REST</text>
+      </g>
+    </g>
+
+    <g transform="translate(616 54)">
+      <rect width="258" height="252" rx="20" fill="#101A28" stroke="#654A83"/>
+      <path d="M0 20A20 20 0 0 1 20 0H238A20 20 0 0 1 258 20V58H0V20Z" fill="#271D36"/>
+      <circle cx="31" cy="29" r="8" fill="#C49BFF" filter="url(#nodeGlow)"/>
+      <text x="51" y="35" fill="#C49BFF" font-size="13" font-weight="800" letter-spacing="1.5">03  INTELLIGENCE</text>
+      <text x="22" y="91" fill="#F2F7FF" font-size="18" font-weight="700">Add useful intelligence.</text>
+      <text x="22" y="120" fill="#92A3BA" font-size="12">Grounded AI workflows that retrieve,</text>
+      <text x="22" y="139" fill="#92A3BA" font-size="12">reason, act, and remain measurable.</text>
+      <g font-family="Consolas, monospace" font-size="10" font-weight="700">
+        <rect x="22" y="174" width="103" height="28" rx="7" fill="#302440"/><text x="35" y="192" fill="#C49BFF">LANGCHAIN</text>
+        <rect x="132" y="174" width="104" height="28" rx="7" fill="#302440"/><text x="145" y="192" fill="#C49BFF">LANGGRAPH</text>
+        <rect x="22" y="210" width="61" height="28" rx="7" fill="#302440"/><text x="37" y="228" fill="#C49BFF">RAG</text>
+        <rect x="90" y="210" width="91" height="28" rx="7" fill="#302440"/><text x="104" y="228" fill="#C49BFF">VECTORS</text>
+        <rect x="188" y="210" width="48" height="28" rx="7" fill="#302440"/><text x="198" y="228" fill="#C49BFF">LLM</text>
+      </g>
+    </g>
+
+    <g transform="translate(906 54)">
+      <rect width="258" height="252" rx="20" fill="#101A28" stroke="#6B463C"/>
+      <path d="M0 20A20 20 0 0 1 20 0H238A20 20 0 0 1 258 20V58H0V20Z" fill="#30201E"/>
+      <circle cx="31" cy="29" r="8" fill="#FF8A68" filter="url(#nodeGlow)"/>
+      <text x="51" y="35" fill="#FF8A68" font-size="13" font-weight="800" letter-spacing="1.8">04  PLATFORM</text>
+      <text x="22" y="91" fill="#F2F7FF" font-size="18" font-weight="700">Ship with confidence.</text>
+      <text x="22" y="120" fill="#92A3BA" font-size="12">Data, containers, and delivery systems</text>
+      <text x="22" y="139" fill="#92A3BA" font-size="12">that keep production dependable.</text>
+      <g font-family="Consolas, monospace" font-size="10" font-weight="700">
+        <rect x="22" y="174" width="105" height="28" rx="7" fill="#3A2925"/><text x="34" y="192" fill="#FF8A68">POSTGRESQL</text>
+        <rect x="134" y="174" width="64" height="28" rx="7" fill="#3A2925"/><text x="148" y="192" fill="#FF8A68">REDIS</text>
+        <rect x="22" y="210" width="77" height="28" rx="7" fill="#3A2925"/><text x="35" y="228" fill="#FF8A68">DOCKER</text>
+        <rect x="106" y="210" width="85" height="28" rx="7" fill="#3A2925"/><text x="118" y="228" fill="#FF8A68">K8S</text>
+        <rect x="198" y="210" width="38" height="28" rx="7" fill="#3A2925"/><text x="206" y="228" fill="#FF8A68">CI</text>
+      </g>
+    </g>
+  </g>
+
+  <g fill="#D9FF70">
+    <path d="M306 178L316 184L306 190V178Z"/><path d="M596 178L606 184L596 190V178Z"/><path d="M886 178L896 184L886 190V178Z"/>
+  </g>
+  <text x="36" y="334" fill="#5D718E" font-family="Consolas, monospace" font-size="9" letter-spacing="1.5">PRODUCT EXPERIENCE  →  RESILIENT SERVICES  →  APPLIED INTELLIGENCE  →  PRODUCTION PLATFORM</text>
+</svg>

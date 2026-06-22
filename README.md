@@ -10,16 +10,34 @@
 
 <br />
 
-## `01 // CURRENT MISSION`
+## `01 // QUICK OVERVIEW`
 
 I build **enterprise-grade web platforms and AI-powered systems** from interface to infrastructure. At Verizon, I work across React and Next.js experiences, Java/Spring services, API integrations, automation, and production reliability.
 
 ```ts
-const currentFocus = {
-  shipping: "resilient full-stack products",
-  exploring: ["agentic AI", "advanced RAG", "multi-agent workflows"],
-  optimizing: ["developer experience", "system clarity", "user outcomes"],
-  principle: "make complex systems feel simple",
+const developer = {
+  name: "Gopikrishna Venepalli",
+  role: "Full Stack Developer @ Verizon",
+  location: "🌎 Remote",
+  experience: "8+ Years",
+
+  expertise: {
+    fullStack: ["React", "Next.js", "Java", "Spring Boot"],
+    aiML: ["LangChain", "OpenAI GPT-4", "RAG", "Vector DBs"],
+    backend: ["Microservices", "REST APIs", "WebFlux"],
+    frontend: ["TypeScript", "Tailwind CSS", "Redux"],
+    databases: ["PostgreSQL", "MongoDB", "Redis"],
+    devOps: ["Docker", "Kubernetes", "Jenkins"],
+  },
+
+  currentlyBuilding: [
+    "🤖 AI-Powered Enterprise Solutions",
+    "🏥 Healthcare AI Assistants",
+    "🎯 Intelligent Customer Support Systems",
+  ],
+
+  seeking: "Senior Software Engineer | AI/ML Roles",
+  availability: "Open to opportunities ✨",
 };
 ```
 
@@ -59,23 +77,37 @@ const currentFocus = {
 
 ## `03 // BUILD LAYERS`
 
+<div align="center">
+  <img src="./assets/build-layers.svg" width="100%" alt="Four connected engineering layers: interface, services, intelligence, and platform" />
+</div>
+
+<br />
+
 <table>
   <tr>
     <td width="25%" valign="top">
-      <b>INTERFACE</b><br/><br/>
-      React<br/>Next.js<br/>TypeScript<br/>Angular<br/>Tailwind CSS
+      <h3>◈ Interface</h3>
+      <p><b>Make complexity feel clear.</b></p>
+      <p><sub>Responsive, accessible product experiences built around real user workflows.</sub></p>
+      <p><code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Angular</code> <code>Tailwind</code></p>
     </td>
     <td width="25%" valign="top">
-      <b>SERVICES</b><br/><br/>
-      Java 17<br/>Spring Boot<br/>Spring WebFlux<br/>Python<br/>FastAPI
+      <h3>⬡ Services</h3>
+      <p><b>Engineer for the long run.</b></p>
+      <p><sub>Resilient APIs and microservices designed for scale, observability, and change.</sub></p>
+      <p><code>Java 17</code> <code>Spring Boot</code> <code>WebFlux</code> <code>Python</code> <code>FastAPI</code></p>
     </td>
     <td width="25%" valign="top">
-      <b>INTELLIGENCE</b><br/><br/>
-      LangChain<br/>LangGraph<br/>RAG systems<br/>Vector search<br/>Agent workflows
+      <h3>✦ Intelligence</h3>
+      <p><b>Add useful intelligence.</b></p>
+      <p><sub>Grounded AI workflows that retrieve, reason, act, and remain measurable.</sub></p>
+      <p><code>LangChain</code> <code>LangGraph</code> <code>RAG</code> <code>Vector Search</code> <code>Agents</code></p>
     </td>
     <td width="25%" valign="top">
-      <b>PLATFORM</b><br/><br/>
-      PostgreSQL<br/>Redis<br/>Docker<br/>Kubernetes<br/>CI/CD
+      <h3>▣ Platform</h3>
+      <p><b>Ship with confidence.</b></p>
+      <p><sub>Data, containers, and delivery systems that keep production dependable.</sub></p>
+      <p><code>PostgreSQL</code> <code>Redis</code> <code>Docker</code> <code>Kubernetes</code> <code>CI/CD</code></p>
     </td>
   </tr>
 </table>
@@ -94,14 +126,58 @@ const currentFocus = {
 
 </div>
 
-## `04 // FIELD NOTES`
+## `04 // PROFESSIONAL JOURNEY`
 
-```text
-2023 — NOW   Verizon          Full-Stack Developer   Enterprise platforms + AI
-2022 — 2023  CDK Global       UI Developer            Angular enterprise products
-2020 — 2021  Byte Cubed LLC   UI Analyst / Developer  Cross-platform mobile systems
-2017 — 2021  Nadella InfoTech UI Developer            React financial experiences
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔴 Verizon</h3>
+      <p><b>Full Stack Developer</b> · <i>Apr 2023 – Present</i></p>
+      <p>
+        🔹 <b>Value Project:</b> Spring Boot microservices + React<br/>
+        🔹 <b>Payment Portal:</b> Next.js migration with TypeScript<br/>
+        🔹 <b>5G Home Internet:</b> Full stack with Python automation<br/>
+        🔹 <b>MFE Architecture:</b> Webpack Module Federation
+      </p>
+      <p><code>Java 17</code> <code>Spring WebFlux</code> <code>React</code> <code>Next.js</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔵 CDK Global</h3>
+      <p><b>UI Developer</b> · <i>Jan 2022 – Mar 2023</i></p>
+      <p>
+        🔹 Enterprise dashboards with Angular 4–6<br/>
+        🔹 RxJS reactive programming patterns<br/>
+        🔹 REST API integration and state management<br/>
+        🔹 Automotive dealership platform
+      </p>
+      <p><code>Angular</code> <code>TypeScript</code> <code>RxJS</code> <code>Angular Material</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔷 Byte Cubed LLC</h3>
+      <p><b>UI Analyst / Developer</b> · <i>Aug 2020 – Dec 2021</i></p>
+      <p>
+        🔹 Hybrid mobile apps with PhoneGap/Cordova<br/>
+        🔹 Cross-platform iOS and Android development<br/>
+        🔹 Offline-first architecture with SQLite<br/>
+        🔹 Native plugin integration
+      </p>
+      <p><code>JavaScript</code> <code>PhoneGap</code> <code>Backbone.js</code> <code>Cordova</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🟣 Nadella InfoTech</h3>
+      <p><b>UI Developer</b> · <i>Nov 2017 – Apr 2021</i></p>
+      <p>
+        🔹 React client portals for wealth management<br/>
+        🔹 Spring Boot REST API collaboration<br/>
+        🔹 Financial dashboards and data visualization<br/>
+        🔹 Highcharts integration
+      </p>
+      <p><code>React</code> <code>JavaScript</code> <code>Spring Boot</code> <code>Highcharts</code></p>
+    </td>
+  </tr>
+</table>
 
 ## `05 // SIGNAL`
 
