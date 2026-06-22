@@ -10,7 +10,7 @@
 
 <br />
 
-## `01 // QUICK OVERVIEW`
+## 🎯 01 — Quick Overview
 
 I build **enterprise-grade web platforms and AI-powered systems** from interface to infrastructure. At Verizon, I work across React and Next.js experiences, Java/Spring services, API integrations, automation, and production reliability.
 
@@ -50,7 +50,7 @@ const developer = {
   </tr>
 </table>
 
-## `02 // SELECTED SYSTEMS`
+## 🚀 02 — Selected Systems
 
 <table>
   <tr>
@@ -75,42 +75,11 @@ const developer = {
   </tr>
 </table>
 
-## `03 // BUILD LAYERS`
+## 🧩 03 — Build Layers
 
 <div align="center">
   <img src="./assets/build-layers.svg" width="100%" alt="Four connected engineering layers: interface, services, intelligence, and platform" />
 </div>
-
-<br />
-
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <h3>◈ Interface</h3>
-      <p><b>Make complexity feel clear.</b></p>
-      <p><sub>Responsive, accessible product experiences built around real user workflows.</sub></p>
-      <p><code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Angular</code> <code>Tailwind</code></p>
-    </td>
-    <td width="25%" valign="top">
-      <h3>⬡ Services</h3>
-      <p><b>Engineer for the long run.</b></p>
-      <p><sub>Resilient APIs and microservices designed for scale, observability, and change.</sub></p>
-      <p><code>Java 17</code> <code>Spring Boot</code> <code>WebFlux</code> <code>Python</code> <code>FastAPI</code></p>
-    </td>
-    <td width="25%" valign="top">
-      <h3>✦ Intelligence</h3>
-      <p><b>Add useful intelligence.</b></p>
-      <p><sub>Grounded AI workflows that retrieve, reason, act, and remain measurable.</sub></p>
-      <p><code>LangChain</code> <code>LangGraph</code> <code>RAG</code> <code>Vector Search</code> <code>Agents</code></p>
-    </td>
-    <td width="25%" valign="top">
-      <h3>▣ Platform</h3>
-      <p><b>Ship with confidence.</b></p>
-      <p><sub>Data, containers, and delivery systems that keep production dependable.</sub></p>
-      <p><code>PostgreSQL</code> <code>Redis</code> <code>Docker</code> <code>Kubernetes</code> <code>CI/CD</code></p>
-    </td>
-  </tr>
-</table>
 
 <div align="center">
 
@@ -126,7 +95,7 @@ const developer = {
 
 </div>
 
-## `04 // PROFESSIONAL JOURNEY`
+## 💼 04 — Professional Journey
 
 <table>
   <tr>
@@ -179,7 +148,7 @@ const developer = {
   </tr>
 </table>
 
-## `05 // SIGNAL`
+## 📡 05 — GitHub Signal
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gopikrishna1980&show_icons=true&hide_border=true&bg_color=070B12&title_color=72F5FF&icon_color=D9FF70&text_color=C8D4E5&rank_icon=github" alt="GitHub statistics" />
