@@ -17,16 +17,16 @@
   <rect width="1200" height="760" rx="30" fill="url(#bg)"/>
   <rect width="1200" height="760" rx="30" fill="url(#dots)"/>
 
-  <g font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" filter="url(#shadow)">
+  <g font-family="Aptos, Segoe UI, Arial, sans-serif" filter="url(#shadow)">
     <g transform="translate(38 38)">
       <rect width="540" height="320" rx="25" fill="#101A28" stroke="#31516A" stroke-width="2"/>
       <path d="M0 25A25 25 0 0 1 25 0H515A25 25 0 0 1 540 25V76H0V25Z" fill="#14283B"/>
       <circle cx="38" cy="38" r="11" fill="#72F5FF" filter="url(#glow)"/>
       <text x="66" y="46" fill="#72F5FF" font-size="18" font-weight="700" letter-spacing="2">01  INTERFACE</text>
-      <text x="30" y="123" fill="#F3F7FD" font-size="29" font-weight="700">Make complexity feel clear.</text>
+      <text x="30" y="123" fill="#F3F7FD" font-family="Aptos Display, Aptos, Segoe UI, Arial, sans-serif" font-size="29" font-weight="700">Make complexity feel clear.</text>
       <text x="30" y="159" fill="#AAB9CC" font-size="16">Fast, accessible product experiences built around</text>
       <text x="30" y="184" fill="#AAB9CC" font-size="16">real user journeys—not implementation details.</text>
-      <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+      <g font-family="Aptos, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
         <rect x="30" y="226" width="88" height="38" rx="10" fill="#18324A"/><text x="51" y="250" fill="#72F5FF">REACT</text>
         <rect x="128" y="226" width="101" height="38" rx="10" fill="#18324A"/><text x="147" y="250" fill="#72F5FF">NEXT.JS</text>
         <rect x="239" y="226" width="126" height="38" rx="10" fill="#18324A"/><text x="257" y="250" fill="#72F5FF">TYPESCRIPT</text>
@@ -40,10 +40,10 @@
       <path d="M0 25A25 25 0 0 1 25 0H515A25 25 0 0 1 540 25V76H0V25Z" fill="#1E3022"/>
       <circle cx="38" cy="38" r="11" fill="#D9FF70" filter="url(#glow)"/>
       <text x="66" y="46" fill="#D9FF70" font-size="18" font-weight="700" letter-spacing="2">02  SERVICES</text>
-      <text x="30" y="123" fill="#F3F7FD" font-size="29" font-weight="700">Engineer for the long run.</text>
+      <text x="30" y="123" fill="#F3F7FD" font-family="Aptos Display, Aptos, Segoe UI, Arial, sans-serif" font-size="29" font-weight="700">Engineer for the long run.</text>
       <text x="30" y="159" fill="#AAB9CC" font-size="16">Resilient APIs and services designed for scale,</text>
       <text x="30" y="184" fill="#AAB9CC" font-size="16">observability, graceful failure, and change.</text>
-      <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+      <g font-family="Aptos, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
         <rect x="30" y="226" width="96" height="38" rx="10" fill="#2B3C25"/><text x="49" y="250" fill="#D9FF70">JAVA 17</text>
         <rect x="136" y="226" width="139" height="38" rx="10" fill="#2B3C25"/><text x="154" y="250" fill="#D9FF70">SPRING BOOT</text>
         <rect x="285" y="226" width="95" height="38" rx="10" fill="#2B3C25"/><text x="303" y="250" fill="#D9FF70">WEBFLUX</text>
@@ -58,10 +58,10 @@
       <path d="M0 25A25 25 0 0 1 25 0H515A25 25 0 0 1 540 25V76H0V25Z" fill="#2C2040"/>
       <circle cx="38" cy="38" r="11" fill="#C49BFF" filter="url(#glow)"/>
       <text x="66" y="46" fill="#C49BFF" font-size="18" font-weight="700" letter-spacing="2">03  INTELLIGENCE</text>
-      <text x="30" y="123" fill="#F3F7FD" font-size="29" font-weight="700">Add useful intelligence.</text>
+      <text x="30" y="123" fill="#F3F7FD" font-family="Aptos Display, Aptos, Segoe UI, Arial, sans-serif" font-size="29" font-weight="700">Add useful intelligence.</text>
       <text x="30" y="159" fill="#AAB9CC" font-size="16">Grounded AI workflows that retrieve, reason,</text>
       <text x="30" y="184" fill="#AAB9CC" font-size="16">act, and remain observable and measurable.</text>
-      <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+      <g font-family="Aptos, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
         <rect x="30" y="226" width="123" height="38" rx="10" fill="#39284D"/><text x="48" y="250" fill="#C49BFF">LANGCHAIN</text>
         <rect x="163" y="226" width="124" height="38" rx="10" fill="#39284D"/><text x="181" y="250" fill="#C49BFF">LANGGRAPH</text>
         <rect x="297" y="226" width="69" height="38" rx="10" fill="#39284D"/><text x="317" y="250" fill="#C49BFF">RAG</text>
@@ -75,10 +75,10 @@
       <path d="M0 25A25 25 0 0 1 25 0H515A25 25 0 0 1 540 25V76H0V25Z" fill="#38231F"/>
       <circle cx="38" cy="38" r="11" fill="#FF8A68" filter="url(#glow)"/>
       <text x="66" y="46" fill="#FF8A68" font-size="18" font-weight="700" letter-spacing="2">04  PLATFORM</text>
-      <text x="30" y="123" fill="#F3F7FD" font-size="29" font-weight="700">Ship with confidence.</text>
+      <text x="30" y="123" fill="#F3F7FD" font-family="Aptos Display, Aptos, Segoe UI, Arial, sans-serif" font-size="29" font-weight="700">Ship with confidence.</text>
       <text x="30" y="159" fill="#AAB9CC" font-size="16">Data, containers, and delivery systems that</text>
       <text x="30" y="184" fill="#AAB9CC" font-size="16">keep production secure and dependable.</text>
-      <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+      <g font-family="Aptos, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
         <rect x="30" y="226" width="133" height="38" rx="10" fill="#472F2A"/><text x="48" y="250" fill="#FF8A68">POSTGRESQL</text>
         <rect x="173" y="226" width="82" height="38" rx="10" fill="#472F2A"/><text x="193" y="250" fill="#FF8A68">REDIS</text>
         <rect x="265" y="226" width="95" height="38" rx="10" fill="#472F2A"/><text x="284" y="250" fill="#FF8A68">DOCKER</text>
